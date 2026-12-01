@@ -11,4 +11,4 @@ sidebar_position: 9
 
 # 多屏开发专题
 
-- [1. 多屏（Multi-Screen）二次开发指南](1_OH6.1_multiscreen_dev.md)
+- [1. 多屏（Multi-Screen）二次开发指南](1_OH6.1_multiscreen_dev.md) —— 复制/扩展模式、按屏独立旋转、屏幕摆放、光标跨屏、显示诊断与接口全景
