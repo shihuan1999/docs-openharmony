@@ -19,3 +19,4 @@ sidebar_position: 5
 - [多屏开发](multi_screen/index.md)
 - [Skills](skills/index.md)
 - [OpenHarmony兼容性测评](xts/index.md)
+- [实时性拓展](realtime/index.md)
